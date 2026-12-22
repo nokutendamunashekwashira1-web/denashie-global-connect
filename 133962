@@ -1,0 +1,445 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#07172d">
+<title>DENASHIE Global Connect</title>
+
+<style>
+*{box-sizing:border-box}
+
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:#07172d;
+ color:#17243b;
+}
+
+header{
+ padding:25px 20px 35px;
+ background:linear-gradient(145deg,#07172d,#123c60);
+ color:white;
+ border-radius:0 0 32px 32px;
+}
+
+.brand{
+ font-size:19px;
+ font-weight:bold;
+ letter-spacing:1px;
+}
+
+.brand span{color:#43e6dc}
+
+.hero{
+ text-align:center;
+ padding:35px 5px 10px;
+}
+
+.globe{
+ font-size:65px;
+}
+
+.hero h1{
+ font-size:32px;
+ line-height:1.25;
+ margin:12px 0;
+}
+
+.hero p{
+ color:#c4d9e9;
+ font-size:16px;
+ line-height:1.6;
+}
+
+.tag{
+ display:inline-block;
+ padding:8px 15px;
+ background:#1a526b;
+ color:#6df4e8;
+ border-radius:30px;
+ font-size:12px;
+ letter-spacing:1px;
+}
+
+main{
+ max-width:850px;
+ margin:auto;
+ padding:20px;
+}
+
+.welcome{
+ background:linear-gradient(120deg,#124d70,#147b85);
+ color:white;
+ border-radius:22px;
+ padding:23px;
+ margin-top:20px;
+}
+
+.welcome h2{margin-top:0}
+
+.heading{
+ color:white;
+ margin:30px 0 15px;
+}
+
+.heading p{
+ color:#a8bdcf;
+}
+
+.grid{
+ display:grid;
+ grid-template-columns:repeat(2,minmax(0,1fr));
+ gap:13px;
+}
+
+.card{
+ background:#102641;
+ border:1px solid #244765;
+ border-radius:19px;
+ padding:19px 14px;
+ color:white;
+ min-height:160px;
+}
+
+.card .icon{
+ font-size:34px;
+ margin-bottom:10px;
+}
+
+.card h3{
+ font-size:17px;
+ color:#69e9e0;
+ margin:5px 0;
+}
+
+.card p{
+ font-size:14px;
+ line-height:1.5;
+ color:#c0d0df;
+}
+
+.panel{
+ background:#102641;
+ border:1px solid #244765;
+ border-radius:20px;
+ padding:20px;
+ margin-top:20px;
+ color:white;
+}
+
+.panel h2,.panel h3{color:#69e9e0}
+
+button{
+ background:#37cfc7;
+ color:#07172d;
+ border:0;
+ padding:13px 16px;
+ border-radius:11px;
+ font-size:15px;
+ font-weight:bold;
+ margin:5px 3px 5px 0;
+ cursor:pointer;
+}
+
+button.secondary{
+ background:transparent;
+ border:1px solid #69e9e0;
+ color:white;
+}
+
+button:focus,textarea:focus{
+ outline:3px solid #ffdb70;
+ outline-offset:3px;
+}
+
+textarea{
+ width:100%;
+ min-height:110px;
+ padding:13px;
+ border-radius:12px;
+ border:2px solid #52728e;
+ font:inherit;
+ margin:10px 0;
+}
+
+footer{
+ text-align:center;
+ padding:30px 15px;
+ margin-top:30px;
+ background:#041020;
+ color:#c4d9e9;
+}
+
+footer strong{
+ color:#43e6dc;
+ font-size:18px;
+}
+
+body.large{font-size:22px}
+
+body.high{
+ background:black;
+ color:white;
+}
+
+body.high .card,
+body.high .panel,
+body.high .welcome{
+ background:black;
+ border:2px solid white;
+ color:white;
+}
+
+body.high h2,body.high h3,
+body.high p{color:white}
+
+@media(max-width:430px){
+ .grid{grid-template-columns:1fr}
+ .hero h1{font-size:28px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+ <div class="brand">
+  DENASHIE <span>GLOBAL CONNECT</span>
+ </div>
+
+ <div class="hero">
+  <div class="globe">🌍</div>
+  <span class="tag">A WORLD WITHOUT BARRIERS</span>
+  <h1>Everyone Deserves<br>To Be Connected.</h1>
+  <p>One platform. Different abilities.<br>Endless possibilities.</p>
+ </div>
+</header>
+
+<main>
+
+<div class="welcome">
+ <h2>Welcome to your world.</h2>
+ <p>
+  Discover accessible tools designed to help
+  you communicate, learn and participate
+  more independently.
+ </p>
+</div>
+
+<div class="heading">
+ <h2>Explore Accessibility</h2>
+ <p>Support for different needs, all in one place.</p>
+</div>
+
+<div class="grid">
+
+<div class="card">
+ <div class="icon">👁️</div>
+ <h3>See & Read</h3>
+ <p>Explore visual accessibility and reading support.</p>
+</div>
+
+<div class="card">
+ <div class="icon">👂</div>
+ <h3>Hear & Understand</h3>
+ <p>Explore captions and visual communication support.</p>
+</div>
+
+<div class="card">
+ <div class="icon">♿</div>
+ <h3>Move & Access</h3>
+ <p>Discover accessible digital controls.</p>
+</div>
+
+<div class="card">
+ <div class="icon">💬</div>
+ <h3>Speak & Connect</h3>
+ <p>Express yourself through alternative communication.</p>
+</div>
+
+<div class="card">
+ <div class="icon">🧠</div>
+ <h3>Learn & Grow</h3>
+ <p>Explore simple instructions and learning support.</p>
+</div>
+
+<div class="card">
+ <div class="icon">🤝</div>
+ <h3>Connect & Belong</h3>
+ <p>A vision for a welcoming inclusive community.</p>
+</div>
+
+</div>
+
+<div class="heading">
+ <h2>Your Personal Settings</h2>
+ <p>Make your experience more comfortable.</p>
+</div>
+
+<div class="panel">
+ <h3>Text appearance</h3>
+ <button onclick="document.body.classList.add('large')">
+  Increase text
+ </button>
+ <button class="secondary" onclick="document.body.classList.remove('large')">
+  Reset text
+ </button>
+
+ <h3>Display contrast</h3>
+ <button onclick="document.body.classList.toggle('high')">
+  Toggle high contrast
+ </button>
+
+ <h3>Voice assistance</h3>
+ <button onclick="speak('Welcome to DENASHIE Global Connect. Everyone deserves to be connected.')">
+  🔊 Read welcome
+ </button>
+ <button class="secondary" onclick="stopVoice()">
+  Stop voice
+ </button>
+</div>
+
+<div class="panel">
+ <h2>Communication Centre</h2>
+ <p>Choose a phrase or write your own.</p>
+
+ <button onclick="speak('Hello')">Hello</button>
+ <button onclick="speak('I need assistance')">I need assistance</button>
+ <button onclick="speak('Please wait for me')">Please wait</button>
+ <button onclick="speak('Thank you')">Thank you</button>
+
+ <textarea id="message"
+ aria-label="Your message"
+ placeholder="Type your message here..."></textarea>
+
+ <button onclick="speakMessage()">🔊 Speak message</button>
+</div>
+
+<div class="panel">
+ <h2>Our Vision</h2>
+ <p>
+  A world where disability does not prevent
+  anyone from accessing technology,
+  opportunities or meaningful connections.
+ </p>
+ <h3>Technology Without Limits.</h3>
+</div>
+
+</main>
+
+<footer>
+ <strong>DENASHIE GLOBAL CONNECT</strong>
+ <p>Connecting abilities. Breaking barriers.</p>
+ <p>Created by DENASHIE Technologies</p>
+ <p>© 2026</p>
+</footer>
+
+<script>
+function speak(text){
+ if(!('speechSynthesis' in window)){
+  alert('Voice assistance is not supported here.');
+  return;
+ }
+ speechSynthesis.cancel();
+ let voice=new SpeechSynthesisUtterance(text);
+ speechSynthesis.speak(voice);
+}
+
+function stopVoice(){
+ if('speechSynthesis' in window){
+  speechSynthesis.cancel();
+ }
+}
+
+function speakMessage(){
+ let message=document.getElementById('message').value.trim();
+ if(message){
+  speak(message);
+ }else{
+  alert('Please type a message first.');
+ }
+}
+</script>
+
+<section style="background:#102b50;color:white;padding:20px;margin:20px;border-radius:15px;">
+  <h2>Speech to Text</h2>
+  <p>Speak into your phone and your words will appear below.</p>
+
+  <textarea id="speechText"
+    placeholder="Your spoken words will appear here..."
+    style="width:100%;height:100px;padding:12px;border-radius:8px;font-size:16px;">
+  </textarea>
+
+  <br><br>
+
+  <button onclick="startListening()"
+    style="padding:12px;background:#43e6dc;border:0;border-radius:8px;">
+    Start Speaking
+  </button>
+
+  <button onclick="stopListening()"
+    style="padding:12px;background:white;border:0;border-radius:8px;">
+    Stop
+  </button>
+
+  <p id="speechStatus">Ready to listen.</p>
+</section>
+
+<script>
+let speechRecognition;
+
+function startListening() {
+  const SpeechRecognition =
+    window.SpeechRecognition ||
+    window.webkitSpeechRecognition;
+
+  if (!SpeechRecognition) {
+    document.getElementById("speechStatus").textContent =
+      "Speech recognition is not supported in this browser.";
+    return;
+  }
+
+  speechRecognition = new SpeechRecognition();
+  speechRecognition.lang = "en-US";
+  speechRecognition.continuous = true;
+  speechRecognition.interimResults = false;
+
+  speechRecognition.onresult = function(event) {
+    let words = "";
+
+    for (let i = event.resultIndex;
+         i < event.results.length; i++) {
+      words += event.results[i][0].transcript + " ";
+    }
+
+    document.getElementById("speechText").value += words;
+  };
+
+  speechRecognition.onerror = function() {
+    document.getElementById("speechStatus").textContent =
+      "Listening error. Please check microphone permission.";
+  };
+
+  speechRecognition.onend = function() {
+    document.getElementById("speechStatus").textContent =
+      "Listening stopped.";
+  };
+
+  speechRecognition.start();
+
+  document.getElementById("speechStatus").textContent =
+    "Listening... Speak now.";
+}
+
+function stopListening() {
+  if (speechRecognition) {
+    speechRecognition.stop();
+  }
+}
+</script>
+
+  
+</body>
+</html>
